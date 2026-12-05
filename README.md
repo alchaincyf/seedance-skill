@@ -16,6 +16,8 @@
 
 </div>
 
+> 🌐 **官方图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/seedance-skill/?utm_source=github&utm_medium=readme&utm_campaign=seedance-skill) ｜ [English Guide →](https://www.huasheng.ai/en/skills/seedance-skill/?utm_source=github&utm_medium=readme&utm_campaign=seedance-skill)
+
 ---
 
 ## 它解决什么
