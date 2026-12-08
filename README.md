@@ -150,3 +150,5 @@ Requires Node 18+, ffmpeg, and optionally Python 3 with opencv-python. See `SKIL
 MIT License · 关注公众号「花叔」获取更多 AI 实践
 
 </div>
+
+**花叔的其他作品**：[Bird Album 鸟类图鉴](https://birdalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-seedance-skill)，世界上每一种鸟一张插画 · [Sea Album 海洋生物图鉴](https://seaalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-seedance-skill)，按颜色和类别认海洋生物 · [全部作品](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-seedance-skill)
